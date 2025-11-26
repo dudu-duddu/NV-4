@@ -1,0 +1,14 @@
+#include <iostream>
+#include <cmath>
+
+struct Point { double x, y; };
+
+double dist(Point a, Point b) {
+    return std::sqrt((a.x-b.x)*(a.x-b.x) +
+                     (a.y-b.y)*(a.y-b.y));
+}
+
+int main() {
+    Point p{0,0}, q{3,4};
+    std::cout << dist(p, q) << "\n";
+}
